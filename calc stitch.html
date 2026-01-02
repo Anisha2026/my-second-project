@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CALC SWITCH</title>
+
+    </head>
+    <body>
+     <script>
+        var a= parseInt(prompt("Enter the number for a"));
+        var b= parseInt(prompt("Enter the number for b"));
+        var operator= prompt("press 1 for add \n press 2 for subtract \n press 3 for multiply \n press 4 for divide");
+        switch(operator){
+
+            case '1':
+                c=a+b;
+                document.write("The value of a="+a+"<br>")
+                document.write("The value of b="+b+"<br>")
+                document.write("The addition of a and b is="+c);
+                break;
+
+            case '2':
+                c=a-b;
+                document.write("The value of a="+a+"<br>")
+                document.write("The value of b="+b+"<br>")
+                document.write("The subtraction of a and b is="+c);
+                break;
+
+            case '3':
+                c=a*b;
+                document.write("The value of a="+a+"<br>")
+                document.write("The value of b="+b+"<br>")
+                document.write("The multiplication of a and b is="+c);
+                break;
+
+            case '4':
+                c=a/b;
+                document.write("The value of a="+a+"<br>")
+                document.write("The value of b="+b+"<br>")
+                document.write("The division of a and b is="+c);
+                break;
+            default:
+                document.write("Invalid operator");
+                break;
+
+
+        }
+    </script>
+    </body>
+</html>

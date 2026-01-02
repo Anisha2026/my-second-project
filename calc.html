@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>from</title>
+    <script>
+        function add() {
+            var num1,num2;
+            num1 = parseInt(document.frm.n1.value);
+            num2 = parseInt(document.frm.n2.value);
+            var total=num1-num2
+            document.frm.result.value=total;
+        }
+         function multi(){
+            var num1,num2;
+            num1 = parseInt(document.frm.n1.value);
+            num2 = parseInt(document.frm.n2.value);
+            var total=num1*num2
+            document.frm.result.value=total;            
+         }
+            function div(){
+                var num1,num2;
+                num1 = parseInt(document.frm.n1.value);
+                num2 = parseInt(document.frm.n2.value);
+                var total=num1/num2
+                document.frm.result.value=total;            
+            }
+        
+    </script>
+</head>
+<body>
+    <form name="frm">
+       Number1:<input type="text" name="n1"><br><br>
+         Number2:<input type="text" name="n2"><br><br>
+         <input type="button" value="+" onclick="add()">
+            <input type="button" value="-" onclick="sub()">
+            <input type="button" value="*" onclick="multi()">
+            <input type="button" value="/" onclick="div()"><br><br>
+         Result:<input type="text" name="result" readonly><br><br>
+    </form>
+</body>
+<html>
